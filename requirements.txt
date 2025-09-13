@@ -1,0 +1,3 @@
+requests
+Flask
+slack_sdk
